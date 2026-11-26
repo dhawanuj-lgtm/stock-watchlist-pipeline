@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24",
+  "generated_at": "2026-11-26",
   "lookback_days": 60,
   "benchmark": "SPY",
   "outperformance_threshold": 2.0,
@@ -7,8 +7,8 @@
   "buy_signals": {
     "count": 30,
     "hit_rate_pct": null,
-    "avg_return_pct": -58.45,
-    "avg_excess_pct": -58.45,
+    "avg_return_pct": -60.35,
+    "avg_excess_pct": -60.35,
     "top_performers": [
       {
         "ticker": "TSM",
@@ -16,10 +16,10 @@
         "signal": "SQUEEZE ON",
         "score_then": 7.6,
         "price_then": 427.3,
-        "price_now": 363.6,
-        "ticker_return_pct": -14.91,
+        "price_now": 342.34,
+        "ticker_return_pct": -19.88,
         "spy_return_pct": null,
-        "excess_return_pct": -14.91,
+        "excess_return_pct": -19.88,
         "correct": null
       },
       {
@@ -28,10 +28,10 @@
         "signal": "SQUEEZE ON",
         "score_then": 7.7,
         "price_then": 429.06,
-        "price_now": 363.6,
-        "ticker_return_pct": -15.26,
+        "price_now": 342.34,
+        "ticker_return_pct": -20.21,
         "spy_return_pct": null,
-        "excess_return_pct": -15.26,
+        "excess_return_pct": -20.21,
         "correct": null
       },
       {
@@ -40,10 +40,10 @@
         "signal": "SQUEEZE ON",
         "score_then": 7.6,
         "price_then": 431.83,
-        "price_now": 363.6,
-        "ticker_return_pct": -15.8,
+        "price_now": 342.34,
+        "ticker_return_pct": -20.72,
         "spy_return_pct": null,
-        "excess_return_pct": -15.8,
+        "excess_return_pct": -20.72,
         "correct": null
       },
       {
@@ -52,10 +52,10 @@
         "signal": "SQUEEZE ON",
         "score_then": 7.6,
         "price_then": 448.64,
-        "price_now": 363.6,
-        "ticker_return_pct": -18.96,
+        "price_now": 342.34,
+        "ticker_return_pct": -23.69,
         "spy_return_pct": null,
-        "excess_return_pct": -18.96,
+        "excess_return_pct": -23.69,
         "correct": null
       },
       {
@@ -64,10 +64,10 @@
         "signal": "CONFLUENCE",
         "score_then": 6.4,
         "price_then": 515.79,
-        "price_now": 334.91,
-        "ticker_return_pct": -35.07,
+        "price_now": 297.06,
+        "ticker_return_pct": -42.41,
         "spy_return_pct": null,
-        "excess_return_pct": -35.07,
+        "excess_return_pct": -42.41,
         "correct": null
       },
       {
@@ -76,10 +76,10 @@
         "signal": "CONFLUENCE",
         "score_then": 5.6,
         "price_then": 40.62,
-        "price_now": 24.53,
-        "ticker_return_pct": -39.62,
+        "price_now": 23.31,
+        "ticker_return_pct": -42.62,
         "spy_return_pct": null,
-        "excess_return_pct": -39.62,
+        "excess_return_pct": -42.62,
         "correct": null
       },
       {
@@ -88,46 +88,10 @@
         "signal": "CONFLUENCE",
         "score_then": 5.4,
         "price_then": 16.77,
-        "price_now": 9.51,
-        "ticker_return_pct": -43.27,
+        "price_now": 9.07,
+        "ticker_return_pct": -45.9,
         "spy_return_pct": null,
-        "excess_return_pct": -43.27,
-        "correct": null
-      },
-      {
-        "ticker": "VICR",
-        "date": "2026-05-13",
-        "signal": "CONFLUENCE",
-        "score_then": 6.0,
-        "price_then": 292.53,
-        "price_now": 142.04,
-        "ticker_return_pct": -51.44,
-        "spy_return_pct": null,
-        "excess_return_pct": -51.44,
-        "correct": null
-      },
-      {
-        "ticker": "VICR",
-        "date": "2026-05-13",
-        "signal": "CONFLUENCE",
-        "score_then": 6.0,
-        "price_then": 292.53,
-        "price_now": 142.04,
-        "ticker_return_pct": -51.44,
-        "spy_return_pct": null,
-        "excess_return_pct": -51.44,
-        "correct": null
-      },
-      {
-        "ticker": "VICR",
-        "date": "2026-05-13",
-        "signal": "CONFLUENCE",
-        "score_then": 6.0,
-        "price_then": 292.53,
-        "price_now": 142.04,
-        "ticker_return_pct": -51.44,
-        "spy_return_pct": null,
-        "excess_return_pct": -51.44,
+        "excess_return_pct": -45.9,
         "correct": null
       },
       {
@@ -136,10 +100,46 @@
         "signal": "CONFLUENCE",
         "score_then": 6.1,
         "price_then": 193.16,
-        "price_now": 90.67,
-        "ticker_return_pct": -53.06,
+        "price_now": 91.37,
+        "ticker_return_pct": -52.7,
         "spy_return_pct": null,
-        "excess_return_pct": -53.06,
+        "excess_return_pct": -52.7,
+        "correct": null
+      },
+      {
+        "ticker": "VICR",
+        "date": "2026-05-13",
+        "signal": "CONFLUENCE",
+        "score_then": 6.0,
+        "price_then": 292.53,
+        "price_now": 125.45,
+        "ticker_return_pct": -57.12,
+        "spy_return_pct": null,
+        "excess_return_pct": -57.12,
+        "correct": null
+      },
+      {
+        "ticker": "VICR",
+        "date": "2026-05-13",
+        "signal": "CONFLUENCE",
+        "score_then": 6.0,
+        "price_then": 292.53,
+        "price_now": 125.45,
+        "ticker_return_pct": -57.12,
+        "spy_return_pct": null,
+        "excess_return_pct": -57.12,
+        "correct": null
+      },
+      {
+        "ticker": "VICR",
+        "date": "2026-05-13",
+        "signal": "CONFLUENCE",
+        "score_then": 6.0,
+        "price_then": 292.53,
+        "price_now": 125.45,
+        "ticker_return_pct": -57.12,
+        "spy_return_pct": null,
+        "excess_return_pct": -57.12,
         "correct": null
       },
       {
@@ -148,10 +148,10 @@
         "signal": "CONFLUENCE",
         "score_then": 5.6,
         "price_then": 11.49,
-        "price_now": 4.03,
-        "ticker_return_pct": -64.93,
+        "price_now": 3.9,
+        "ticker_return_pct": -66.06,
         "spy_return_pct": null,
-        "excess_return_pct": -64.93,
+        "excess_return_pct": -66.06,
         "correct": null
       },
       {
@@ -160,10 +160,10 @@
         "signal": "CONFLUENCE",
         "score_then": 5.0,
         "price_then": 10.38,
-        "price_now": 3.6,
-        "ticker_return_pct": -65.32,
+        "price_now": 3.52,
+        "ticker_return_pct": -66.09,
         "spy_return_pct": null,
-        "excess_return_pct": -65.32,
+        "excess_return_pct": -66.09,
         "correct": null
       },
       {
@@ -172,22 +172,22 @@
         "signal": "CONFLUENCE",
         "score_then": 5.0,
         "price_then": 10.38,
-        "price_now": 3.6,
-        "ticker_return_pct": -65.32,
+        "price_now": 3.52,
+        "ticker_return_pct": -66.09,
         "spy_return_pct": null,
-        "excess_return_pct": -65.32,
+        "excess_return_pct": -66.09,
         "correct": null
       },
       {
-        "ticker": "QBTS",
-        "date": "2026-05-13",
+        "ticker": "ELVA",
+        "date": "2026-05-14",
         "signal": "CONFLUENCE",
-        "score_then": 5.8,
-        "price_then": 22.35,
-        "price_now": 7.31,
-        "ticker_return_pct": -67.29,
+        "score_then": 5.1,
+        "price_then": 11.05,
+        "price_now": 3.52,
+        "ticker_return_pct": -68.14,
         "spy_return_pct": null,
-        "excess_return_pct": -67.29,
+        "excess_return_pct": -68.14,
         "correct": null
       }
     ]
@@ -195,8 +195,8 @@
   "avoid_signals": {
     "count": 433,
     "hit_rate_pct": null,
-    "avg_return_pct": -43.75,
-    "avg_excess_pct": -43.75,
+    "avg_return_pct": -46.04,
+    "avg_excess_pct": -46.04,
     "top_avoided": [
       {
         "ticker": "SNDK",
@@ -204,10 +204,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.3,
         "price_then": 1630.95,
-        "price_now": 87.71,
-        "ticker_return_pct": -94.62,
+        "price_now": 73.61,
+        "ticker_return_pct": -95.49,
         "spy_return_pct": null,
-        "excess_return_pct": -94.62,
+        "excess_return_pct": -95.49,
         "correct": null
       },
       {
@@ -216,10 +216,10 @@
         "signal": "RISK WATCH",
         "score_then": 5.9,
         "price_then": 1594.77,
-        "price_now": 87.71,
-        "ticker_return_pct": -94.5,
+        "price_now": 73.61,
+        "ticker_return_pct": -95.38,
         "spy_return_pct": null,
-        "excess_return_pct": -94.5,
+        "excess_return_pct": -95.38,
         "correct": null
       },
       {
@@ -228,10 +228,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.0,
         "price_then": 1559.12,
-        "price_now": 87.71,
-        "ticker_return_pct": -94.37,
+        "price_now": 73.61,
+        "ticker_return_pct": -95.28,
         "spy_return_pct": null,
-        "excess_return_pct": -94.37,
+        "excess_return_pct": -95.28,
         "correct": null
       },
       {
@@ -240,10 +240,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.0,
         "price_then": 1484.95,
-        "price_now": 87.71,
-        "ticker_return_pct": -94.09,
+        "price_now": 73.61,
+        "ticker_return_pct": -95.04,
         "spy_return_pct": null,
-        "excess_return_pct": -94.09,
+        "excess_return_pct": -95.04,
         "correct": null
       },
       {
@@ -252,10 +252,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.0,
         "price_then": 1458.42,
-        "price_now": 87.71,
-        "ticker_return_pct": -93.99,
+        "price_now": 73.61,
+        "ticker_return_pct": -94.95,
         "spy_return_pct": null,
-        "excess_return_pct": -93.99,
+        "excess_return_pct": -94.95,
         "correct": null
       },
       {
@@ -264,10 +264,10 @@
         "signal": "RISK WATCH",
         "score_then": 5.8,
         "price_then": 1445.99,
-        "price_now": 87.71,
-        "ticker_return_pct": -93.93,
+        "price_now": 73.61,
+        "ticker_return_pct": -94.91,
         "spy_return_pct": null,
-        "excess_return_pct": -93.93,
+        "excess_return_pct": -94.91,
         "correct": null
       },
       {
@@ -276,10 +276,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.2,
         "price_then": 1240.89,
-        "price_now": 87.71,
-        "ticker_return_pct": -92.93,
+        "price_now": 73.61,
+        "ticker_return_pct": -94.07,
         "spy_return_pct": null,
-        "excess_return_pct": -92.93,
+        "excess_return_pct": -94.07,
         "correct": null
       },
       {
@@ -288,10 +288,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.3,
         "price_then": 8.39,
-        "price_now": 1.2,
-        "ticker_return_pct": -85.7,
+        "price_now": 1.1,
+        "ticker_return_pct": -86.89,
         "spy_return_pct": null,
-        "excess_return_pct": -85.7,
+        "excess_return_pct": -86.89,
         "correct": null
       },
       {
@@ -300,10 +300,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.2,
         "price_then": 8.33,
-        "price_now": 1.2,
-        "ticker_return_pct": -85.59,
+        "price_now": 1.1,
+        "ticker_return_pct": -86.79,
         "spy_return_pct": null,
-        "excess_return_pct": -85.59,
+        "excess_return_pct": -86.79,
         "correct": null
       },
       {
@@ -312,10 +312,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.1,
         "price_then": 7.18,
-        "price_now": 1.2,
-        "ticker_return_pct": -83.3,
+        "price_now": 1.1,
+        "ticker_return_pct": -84.69,
         "spy_return_pct": null,
-        "excess_return_pct": -83.3,
+        "excess_return_pct": -84.69,
         "correct": null
       }
     ]
