@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-11",
   "lookback_days": 60,
   "benchmark": "SPY",
   "outperformance_threshold": 2.0,
@@ -7,8 +7,8 @@
   "buy_signals": {
     "count": 33,
     "hit_rate_pct": null,
-    "avg_return_pct": -54.36,
-    "avg_excess_pct": -54.36,
+    "avg_return_pct": -55.92,
+    "avg_excess_pct": -55.92,
     "top_performers": [
       {
         "ticker": "TSM",
@@ -16,10 +16,10 @@
         "signal": "SQUEEZE ON",
         "score_then": 7.6,
         "price_then": 427.3,
-        "price_now": 340.8,
-        "ticker_return_pct": -20.24,
+        "price_now": 324.26,
+        "ticker_return_pct": -24.11,
         "spy_return_pct": null,
-        "excess_return_pct": -20.24,
+        "excess_return_pct": -24.11,
         "correct": null
       },
       {
@@ -28,10 +28,10 @@
         "signal": "SQUEEZE ON",
         "score_then": 7.7,
         "price_then": 429.06,
-        "price_now": 340.8,
-        "ticker_return_pct": -20.57,
+        "price_now": 324.26,
+        "ticker_return_pct": -24.43,
         "spy_return_pct": null,
-        "excess_return_pct": -20.57,
+        "excess_return_pct": -24.43,
         "correct": null
       },
       {
@@ -40,94 +40,10 @@
         "signal": "SQUEEZE ON",
         "score_then": 7.6,
         "price_then": 431.83,
-        "price_now": 340.8,
-        "ticker_return_pct": -21.08,
+        "price_now": 324.26,
+        "ticker_return_pct": -24.91,
         "spy_return_pct": null,
-        "excess_return_pct": -21.08,
-        "correct": null
-      },
-      {
-        "ticker": "TSM",
-        "date": "2026-09-24",
-        "signal": "SQUEEZE ON",
-        "score_then": 7.6,
-        "price_then": 448.64,
-        "price_now": 340.8,
-        "ticker_return_pct": -24.04,
-        "spy_return_pct": null,
-        "excess_return_pct": -24.04,
-        "correct": null
-      },
-      {
-        "ticker": "TSM",
-        "date": "2026-10-08",
-        "signal": "SQUEEZE ON",
-        "score_then": 7.7,
-        "price_then": 456.88,
-        "price_now": 340.8,
-        "ticker_return_pct": -25.41,
-        "spy_return_pct": null,
-        "excess_return_pct": -25.41,
-        "correct": null
-      },
-      {
-        "ticker": "TSM",
-        "date": "2026-10-01",
-        "signal": "SQUEEZE ON",
-        "score_then": 7.6,
-        "price_then": 458.72,
-        "price_now": 340.8,
-        "ticker_return_pct": -25.71,
-        "spy_return_pct": null,
-        "excess_return_pct": -25.71,
-        "correct": null
-      },
-      {
-        "ticker": "DELL",
-        "date": "2026-09-03",
-        "signal": "CONFLUENCE",
-        "score_then": 6.4,
-        "price_then": 515.79,
-        "price_now": 334.14,
-        "ticker_return_pct": -35.22,
-        "spy_return_pct": null,
-        "excess_return_pct": -35.22,
-        "correct": null
-      },
-      {
-        "ticker": "UMAC",
-        "date": "2026-05-14",
-        "signal": "CONFLUENCE",
-        "score_then": 5.4,
-        "price_then": 16.77,
-        "price_now": 10.64,
-        "ticker_return_pct": -36.53,
-        "spy_return_pct": null,
-        "excess_return_pct": -36.53,
-        "correct": null
-      },
-      {
-        "ticker": "WOLF",
-        "date": "2026-10-08",
-        "signal": "CONFLUENCE",
-        "score_then": 5.1,
-        "price_then": 30.59,
-        "price_now": 18.98,
-        "ticker_return_pct": -37.95,
-        "spy_return_pct": null,
-        "excess_return_pct": -37.95,
-        "correct": null
-      },
-      {
-        "ticker": "SMCI",
-        "date": "2026-09-17",
-        "signal": "CONFLUENCE",
-        "score_then": 5.6,
-        "price_then": 40.62,
-        "price_now": 23.08,
-        "ticker_return_pct": -43.19,
-        "spy_return_pct": null,
-        "excess_return_pct": -43.19,
+        "excess_return_pct": -24.91,
         "correct": null
       },
       {
@@ -136,10 +52,94 @@
         "signal": "CONFLUENCE",
         "score_then": 6.1,
         "price_then": 193.16,
-        "price_now": 99.59,
-        "ticker_return_pct": -48.44,
+        "price_now": 139.84,
+        "ticker_return_pct": -27.61,
         "spy_return_pct": null,
-        "excess_return_pct": -48.44,
+        "excess_return_pct": -27.61,
+        "correct": null
+      },
+      {
+        "ticker": "TSM",
+        "date": "2026-09-24",
+        "signal": "SQUEEZE ON",
+        "score_then": 7.6,
+        "price_then": 448.64,
+        "price_now": 324.26,
+        "ticker_return_pct": -27.72,
+        "spy_return_pct": null,
+        "excess_return_pct": -27.72,
+        "correct": null
+      },
+      {
+        "ticker": "TSM",
+        "date": "2026-10-08",
+        "signal": "SQUEEZE ON",
+        "score_then": 7.7,
+        "price_then": 456.88,
+        "price_now": 324.26,
+        "ticker_return_pct": -29.03,
+        "spy_return_pct": null,
+        "excess_return_pct": -29.03,
+        "correct": null
+      },
+      {
+        "ticker": "TSM",
+        "date": "2026-10-01",
+        "signal": "SQUEEZE ON",
+        "score_then": 7.6,
+        "price_then": 458.72,
+        "price_now": 324.26,
+        "ticker_return_pct": -29.31,
+        "spy_return_pct": null,
+        "excess_return_pct": -29.31,
+        "correct": null
+      },
+      {
+        "ticker": "UMAC",
+        "date": "2026-05-14",
+        "signal": "CONFLUENCE",
+        "score_then": 5.4,
+        "price_then": 16.77,
+        "price_now": 11.11,
+        "ticker_return_pct": -33.73,
+        "spy_return_pct": null,
+        "excess_return_pct": -33.73,
+        "correct": null
+      },
+      {
+        "ticker": "DELL",
+        "date": "2026-09-03",
+        "signal": "CONFLUENCE",
+        "score_then": 6.4,
+        "price_then": 515.79,
+        "price_now": 329.99,
+        "ticker_return_pct": -36.02,
+        "spy_return_pct": null,
+        "excess_return_pct": -36.02,
+        "correct": null
+      },
+      {
+        "ticker": "WOLF",
+        "date": "2026-10-08",
+        "signal": "CONFLUENCE",
+        "score_then": 5.1,
+        "price_then": 30.59,
+        "price_now": 18.49,
+        "ticker_return_pct": -39.56,
+        "spy_return_pct": null,
+        "excess_return_pct": -39.56,
+        "correct": null
+      },
+      {
+        "ticker": "SMCI",
+        "date": "2026-09-17",
+        "signal": "CONFLUENCE",
+        "score_then": 5.6,
+        "price_then": 40.62,
+        "price_now": 22.37,
+        "ticker_return_pct": -44.94,
+        "spy_return_pct": null,
+        "excess_return_pct": -44.94,
         "correct": null
       },
       {
@@ -148,10 +148,10 @@
         "signal": "CONFLUENCE",
         "score_then": 6.0,
         "price_then": 292.53,
-        "price_now": 131.81,
-        "ticker_return_pct": -54.94,
+        "price_now": 122.94,
+        "ticker_return_pct": -57.97,
         "spy_return_pct": null,
-        "excess_return_pct": -54.94,
+        "excess_return_pct": -57.97,
         "correct": null
       },
       {
@@ -160,10 +160,10 @@
         "signal": "CONFLUENCE",
         "score_then": 6.0,
         "price_then": 292.53,
-        "price_now": 131.81,
-        "ticker_return_pct": -54.94,
+        "price_now": 122.94,
+        "ticker_return_pct": -57.97,
         "spy_return_pct": null,
-        "excess_return_pct": -54.94,
+        "excess_return_pct": -57.97,
         "correct": null
       },
       {
@@ -172,10 +172,10 @@
         "signal": "CONFLUENCE",
         "score_then": 6.0,
         "price_then": 292.53,
-        "price_now": 131.81,
-        "ticker_return_pct": -54.94,
+        "price_now": 122.94,
+        "ticker_return_pct": -57.97,
         "spy_return_pct": null,
-        "excess_return_pct": -54.94,
+        "excess_return_pct": -57.97,
         "correct": null
       },
       {
@@ -184,10 +184,10 @@
         "signal": "CONFLUENCE",
         "score_then": 5.8,
         "price_then": 22.35,
-        "price_now": 9.86,
-        "ticker_return_pct": -55.88,
+        "price_now": 9.24,
+        "ticker_return_pct": -58.66,
         "spy_return_pct": null,
-        "excess_return_pct": -55.88,
+        "excess_return_pct": -58.66,
         "correct": null
       }
     ]
@@ -195,8 +195,8 @@
   "avoid_signals": {
     "count": 481,
     "hit_rate_pct": null,
-    "avg_return_pct": -42.3,
-    "avg_excess_pct": -42.3,
+    "avg_return_pct": -42.58,
+    "avg_excess_pct": -42.58,
     "top_avoided": [
       {
         "ticker": "SNDK",
@@ -204,10 +204,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.3,
         "price_then": 1630.95,
-        "price_now": 90.83,
-        "ticker_return_pct": -94.43,
+        "price_now": 85.43,
+        "ticker_return_pct": -94.76,
         "spy_return_pct": null,
-        "excess_return_pct": -94.43,
+        "excess_return_pct": -94.76,
         "correct": null
       },
       {
@@ -216,10 +216,10 @@
         "signal": "RISK WATCH",
         "score_then": 5.9,
         "price_then": 1594.77,
-        "price_now": 90.83,
-        "ticker_return_pct": -94.3,
+        "price_now": 85.43,
+        "ticker_return_pct": -94.64,
         "spy_return_pct": null,
-        "excess_return_pct": -94.3,
+        "excess_return_pct": -94.64,
         "correct": null
       },
       {
@@ -228,10 +228,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.0,
         "price_then": 1559.12,
-        "price_now": 90.83,
-        "ticker_return_pct": -94.17,
+        "price_now": 85.43,
+        "ticker_return_pct": -94.52,
         "spy_return_pct": null,
-        "excess_return_pct": -94.17,
+        "excess_return_pct": -94.52,
         "correct": null
       },
       {
@@ -240,10 +240,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.0,
         "price_then": 1484.95,
-        "price_now": 90.83,
-        "ticker_return_pct": -93.88,
+        "price_now": 85.43,
+        "ticker_return_pct": -94.25,
         "spy_return_pct": null,
-        "excess_return_pct": -93.88,
+        "excess_return_pct": -94.25,
         "correct": null
       },
       {
@@ -252,10 +252,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.0,
         "price_then": 1458.42,
-        "price_now": 90.83,
-        "ticker_return_pct": -93.77,
+        "price_now": 85.43,
+        "ticker_return_pct": -94.14,
         "spy_return_pct": null,
-        "excess_return_pct": -93.77,
+        "excess_return_pct": -94.14,
         "correct": null
       },
       {
@@ -264,10 +264,10 @@
         "signal": "RISK WATCH",
         "score_then": 5.8,
         "price_then": 1445.99,
-        "price_now": 90.83,
-        "ticker_return_pct": -93.72,
+        "price_now": 85.43,
+        "ticker_return_pct": -94.09,
         "spy_return_pct": null,
-        "excess_return_pct": -93.72,
+        "excess_return_pct": -94.09,
         "correct": null
       },
       {
@@ -276,10 +276,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.2,
         "price_then": 1240.89,
-        "price_now": 90.83,
-        "ticker_return_pct": -92.68,
+        "price_now": 85.43,
+        "ticker_return_pct": -93.12,
         "spy_return_pct": null,
-        "excess_return_pct": -92.68,
+        "excess_return_pct": -93.12,
         "correct": null
       },
       {
@@ -288,10 +288,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.3,
         "price_then": 8.39,
-        "price_now": 1.25,
-        "ticker_return_pct": -85.1,
+        "price_now": 1.12,
+        "ticker_return_pct": -86.65,
         "spy_return_pct": null,
-        "excess_return_pct": -85.1,
+        "excess_return_pct": -86.65,
         "correct": null
       },
       {
@@ -300,10 +300,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.2,
         "price_then": 8.33,
-        "price_now": 1.25,
-        "ticker_return_pct": -84.99,
+        "price_now": 1.12,
+        "ticker_return_pct": -86.55,
         "spy_return_pct": null,
-        "excess_return_pct": -84.99,
+        "excess_return_pct": -86.55,
         "correct": null
       },
       {
@@ -312,10 +312,10 @@
         "signal": "RISK WATCH",
         "score_then": 6.1,
         "price_then": 7.18,
-        "price_now": 1.25,
-        "ticker_return_pct": -82.6,
+        "price_now": 1.12,
+        "ticker_return_pct": -84.41,
         "spy_return_pct": null,
-        "excess_return_pct": -82.6,
+        "excess_return_pct": -84.41,
         "correct": null
       }
     ]
